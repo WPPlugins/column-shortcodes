@@ -8,6 +8,7 @@
 .one_fifth,
 .two_fifth,
 .three_fifth,
+.four_fifth,
 .one_sixth {
 	float: left;
 }
@@ -48,6 +49,9 @@
 .three_fifth  {
 	width: 60%;
 }
+.four_fifth  {
+	width: 80%;
+}
 .one_sixth  {
 	width: 16.6%;
 }
@@ -85,6 +89,10 @@
 }
 .three_fifth  {
 	width: 57%;
+	margin-right: 3%;
+}
+.four_fifth  {
+	width: 76%;
 	margin-right: 3%;
 }
 .one_sixth  {
